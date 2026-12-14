@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Bookmarklets</title>
+</head>
+
+<body>
+    <h1>Bookmarklets</h1>
+    <p>Press Ctrl+Shift+B to show the bookmarks bar, then drag the links below:</p>
+    <p><a id="a1" href="#">unlocked f12</a></p>
+    <p><a id="a2" href="#">unlocked copy</a></p>
+    <script>
+        fetch('./unlocked-f12.txt').then(r => r.text()).then(t => { document.getElementById('a1').href = t.trim() });
+        fetch('./unlocked-copy.txt').then(r => r.text()).then(t => { document.getElementById('a2').href = t.trim() });
+    </script>
+</body>
+
+</html>
